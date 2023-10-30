@@ -11,3 +11,6 @@ Compounds with different aromaticity annotation have same InChi keys.
 ![smiles1](https://github.com/Ohyeon5/scratch/assets/37698036/a219a1fa-4999-4eec-8920-f6f175cd67e7)
 ![smiles2](https://github.com/Ohyeon5/scratch/assets/37698036/2120044d-31cd-4af0-8d6b-24bf1911b494)
 
+## Reference
+> https://depth-first.com/articles/2020/02/10/a-comprehensive-treatment-of-aromaticity-in-the-smiles-language/
+
