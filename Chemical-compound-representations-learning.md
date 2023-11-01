@@ -4,7 +4,7 @@ Notes for chemical compound annotations
 ## [InChi Wiki](https://en.wikipedia.org/wiki/International_Chemical_Identifier)
 HIGHLIGHT: The InChIKey currently consists of three parts separated by hyphens, of 14, 10 and one character(s), respectively, like XXXXXXXXXXXXXX-YYYYYYYYFV-P. The first 14 characters result from a SHA-256 hash of the connectivity information (the main layer and /q sublayer of the charge layer) of the InChI. The second part consists of 10 characters resulting from a hash of the remaining layers of the InChI, a single character indicating the kind of InChIKey (S for standard and N for nonstandard), and a character indicating the version of InChI used (currently A for version 1.) Finally, the single character at the end indicates the [protonation](https://en.wikipedia.org/wiki/Protonation) of the core parent structure, corresponding to the /p sublayer of the charge layer (N for no protonation, O, P, ... if protons should be added and M, L, ... if they should be removed.)
 
->> quick search can be done with the first 14 characters
+**quick search can be done with the first 14 characters**
 
 
 # Aromaticity and InChi (InChi Key)
