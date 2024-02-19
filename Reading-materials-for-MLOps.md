@@ -1,0 +1,2 @@
+- [Google MLOps CI/CD and CT guideline](https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning)
+- [Google MLOps Pitfalls => Machine Learning: The High-Interest Credit Card of Technical Debt](https://storage.googleapis.com/gweb-research2023-media/pubtools/pdf/43146.pdf)
